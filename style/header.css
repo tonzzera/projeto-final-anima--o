@@ -1,0 +1,41 @@
+header {
+    padding-top: 3.5rem;
+    width: 100%;
+    box-sizing: border-box;
+    
+    min-height: 100vh;
+    background-image: url(/assets/images/hero-background.png);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 70rem;
+    margin-inline: auto;
+}
+
+
+.title {
+    margin-inline: auto;
+    text-align: center;
+    max-width: 41rem;
+
+    & h1 {
+        margin-top: 11rem;
+        color: #F8FBFB;
+        font: 700 3rem/120% var(--ff-sans);
+    }
+
+    & p {
+        margin-top: 2rem;
+        color: #E2E7E9;
+        font: var(--body-lg-reg);
+    }
+}
+
+

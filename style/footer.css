@@ -1,0 +1,73 @@
+footer {
+    font-family: var(--ff-sans);
+    display: flex;
+    max-width: 90rem;
+    height: 26rem;
+    margin-inline: auto;
+    justify-content: space-between;
+    background-image: url(../assets/images/book-trace-background.png);
+    background-position: center;
+    background-size: cover;
+    padding-block: 6rem;
+    padding-inline: 10rem;
+
+    li {
+        list-style: none;
+    }
+
+    a {
+        color: #73B6D2;
+        font: var(--link);
+        text-decoration: none;
+        transition: color 300ms ease;
+    }
+
+    a:hover {
+        color: white;
+
+    }
+
+}
+
+.logo-social {
+    width: 14.375rem;
+
+    .logo-style {
+        border-bottom: 1px solid grey;
+    }
+}
+
+.social-media {
+    display: flex;
+    margin-top: 1rem;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.title-nav {
+    display: flex;
+    height: 8.9375rem;
+
+    h3 {
+        color: white;
+        font: var(--title-xs);
+        font-weight: bold;
+    }
+
+    .nav-1 {
+        margin-right: 3.5rem;
+        display: grid;
+
+        li {
+            margin-top: .75rem;
+        }
+    }
+
+    .nav-2 {
+        display: grid;
+
+        li {
+            margin-top: .75rem;
+        }
+    }
+}

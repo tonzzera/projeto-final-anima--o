@@ -1,0 +1,27 @@
+.btn-sm {
+    padding: .75rem 1.25rem;
+    background-color: #7D298A;
+    border-radius: .5rem;
+    font: 700 0.875rem/120% var(--ff-sans);
+    color: #F8FBFB;
+}
+
+.btn-md {
+    width: 15rem;
+    height: 2.5rem;
+    padding: .75rem 3.75rem;
+    background-color: #144A72;
+    border-radius: .5rem;
+    color: white;
+
+
+
+}
+
+.btn-md-purple {
+    padding-inline: 3.1rem;
+    padding-block: .75rem;
+    background-color: #7D298A;
+    border-radius: .5rem;
+    color: white;
+}

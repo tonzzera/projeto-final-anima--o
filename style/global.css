@@ -1,0 +1,46 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --ff-sans: 'raleway', sans-serif;
+    --title-lg: 700 3rem/120% var(--ff-sans);
+    --title-md: 700 2.5rem/120% var(--ff-sans);
+    --title-sm: 700 2rem/120% var(--ff-sans);
+    --title-xs: 700 1rem/140% var(--ff-sans);
+    --sub:500 2rem/200% var(--ff-sans);
+    --body-lg-bold: 700 1.25rem/140% var(--ff-sans);
+    --body-lg-reg: 400 1.25rem/140% var(--ff-sans);
+    --body-md-bold: 700 1rem/140% var(--ff-sans);
+    --body-md-reg: 400 1rem/140% var(--ff-sans);
+    --body-sm-bold: 700 .875rem/140% var(--ff-sans);
+    --body-sm-reg: 400 .875rem/140% var(--ff-sans);
+    --body-xs-bold: 700 .75rem/140% var(--ff-sans);
+    --body-xs-reg: 400 .75rem/140% var(--ff-sans);
+    --button: 700 .875rem/120% var(--ff-sans);
+    --link: 500 .875rem/120% var(--ff-sans);
+    --tag:700 .625rem/120% var(--ff-sans);
+}
+
+body{
+    margin-inline: auto;
+    padding-inline: 10rem;
+    background-color: #00050A;
+}
+a{
+    text-decoration: none;
+    font: var(--button);
+    font-family: var(--ff-sans);
+}
+.flex{
+    display: flex;
+}
+
+.margin{
+    margin-top: 1.5rem;
+}
+

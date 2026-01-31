@@ -1,0 +1,175 @@
+.cards {
+    display: flex;
+    margin-block: 15rem;
+    justify-content: center;
+    gap: .5rem;
+
+    
+}
+
+.title{
+    margin-top: 15rem;
+        h2{
+            font: var(--title-sm);
+            color: white;
+            text-align: center;
+        }
+    }
+
+
+.card {
+    width: 18rem;
+    height: 26rem;
+    border-radius: 1rem;
+    border: 1px solid #000F1F;
+    padding-inline: 2rem;
+    padding-block: 2rem;
+    color: white;
+    font-family: var(--ff-sans);
+    display: flex;
+    justify-content: center;
+
+    h3 {
+        color: #73B6D2;
+        margin-bottom: 1.5rem;
+        font: var(--title-xs);
+    }
+
+    p {
+        font: var(--title-md);
+        font-size: 2rem;
+    }
+
+    small {
+        display: inline-block;
+        margin-bottom: 3rem;
+    }
+
+
+
+    a {
+        display: inline-block;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    li {
+        font: var(--body-xs-reg);
+        margin-bottom: .75rem;
+        position: relative;
+        padding-left: 30px;
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+
+    }
+
+    li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        width: 2rem;
+        height: 2rem;
+        background-image: url('../assets/icons/star-blue.svg');
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        rotate: -8deg;
+    }
+
+
+
+}
+
+.mensal {
+    align-items: center;
+    justify-content: center;
+    z-index: 01;
+    rotate: -8deg;
+    margin-top: 2rem;
+    transition: transform 600ms ease, filter 300ms ease;
+
+    h3 {
+        margin-top: 2rem;
+    }
+
+    a {
+        margin-bottom: 2rem;
+    }
+
+    small {
+        margin-bottom: 7rem;
+    }
+}
+
+.semestral {
+    background-color: #002347;
+    border: none;
+    z-index: 1;
+    transition: transform 600ms ease, filter 300ms ease;
+
+    h3 {
+        color: #C59DD2;
+    }
+
+    small {
+        margin-bottom: 4.75rem;
+    }
+
+    li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        width: 2rem;
+        height: 2rem;
+        background-image: url('../assets/icons/star-purple.svg');
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        rotate: 0deg;
+    }
+}
+
+.anual {
+
+    rotate: 8deg;
+    margin-top: 2rem;
+    transition: transform 600ms ease, filter 300ms ease;
+
+    h3 {
+        margin-top: .5rem;
+    }
+
+}
+
+#style-p {
+    text-transform: uppercase;
+    font: var(--tag);
+    font-size: 0.625rem;
+    width: 5.625rem;
+    height: 1.875rem;
+    padding-block: .25rem;
+    padding-inline: 1.25rem;
+    background-color: #144A72;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 999px;
+}
+
+.destaque {
+    justify-content: space-between;
+}
+
+
+.animate:hover {
+    transform: translatey(-1.5rem);
+    background-color: #002347;
+    z-index: 2;
+    filter: brightness(1.1);
+
+}

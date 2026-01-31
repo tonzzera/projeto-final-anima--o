@@ -1,0 +1,196 @@
+.title-kit {
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    margin-top: 6rem;
+    font: var(--title-sm);
+    margin-inline: auto;
+}
+
+.kit-month>p {
+    font: var(--body-md-reg);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#book {
+    width: 29.18rem;
+    height: 38.56rem;
+    z-index: 1;
+}
+
+
+.marcador {
+    width: 10.75rem;
+    height: 33.5rem;
+}
+
+.seta-1 {
+    width: 10.90rem;
+    height: 1.875rem;
+}
+
+.seta-2 {
+    width: 6.55rem;
+    height: 7.93rem;
+}
+
+.seta-3 {
+    width: 9.1rem;
+    height: 9.46rem;
+}
+
+.marcador-1 {
+    transform: rotate(10deg);
+}
+
+
+.broche {
+    width: 13rem;
+    height: 15rem;
+}
+
+.text {
+    font: var(--body-md-reg);
+    color: white;
+}
+
+#book-presentation {
+    width: 90rem;
+    height: 60rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-inline: auto;
+    position: relative;
+
+    span {
+        color: white;
+        font: var(--body-md-reg);
+    }
+}
+
+.book-position {
+    margin-top: 8rem;
+}
+
+.top-left {
+    position: absolute;
+    width: 19.5rem;
+    height: 7rem;
+    top: 13.5rem;
+    left: 22rem;
+    z-index: -1;
+
+    .text-1 {
+        position: absolute;
+        left: -4.5rem;
+        top: -2rem;
+    }
+}
+
+.bot-left {
+    position: absolute;
+    left: 22rem;
+    width: 30rem;
+    height: 30rem;
+    bottom: 1rem;
+    rotate: -5deg;
+    z-index: -1;
+
+    .text-2 {
+        position: absolute;
+        rotate: 5deg;
+        left: -4rem;
+        bottom: 23rem;
+    }
+
+    .seta-2 {
+        position: absolute;
+        left: -2.5rem;
+        bottom: 14rem;
+
+    }
+    .broche{
+        position: absolute;
+        bottom: 1.5rem;
+    }
+}
+
+.right {
+    position: absolute;
+    right: 23rem;
+    top: 9.5rem;
+    width: 30rem;
+    height: 30rem;
+    z-index: -1;
+    
+
+    .marcador-amarelo{
+        position: absolute;
+        rotate: 8deg;
+        top: 1rem;
+        right: 0rem;
+        z-index: -1;
+        
+    }
+
+    .marcador-roxo{
+        position: absolute;
+        rotate: 18deg;
+        z-index: -2;
+        right: -6rem;
+        top: 5.5rem;
+    }
+
+    .seta-3{
+        position: absolute;
+        top: 37rem;
+        right: -3rem;
+    }
+
+    .text-3{
+        width: 11.3rem;
+        position: absolute;
+        top: 47rem;
+        right: -1rem;
+
+    }
+}
+
+.top-left,
+.bot-left,
+.right {
+    opacity: 0;
+    transform: translate(0, 0);
+}
+
+.top-left {
+    transform: translate(10rem, 6rem);
+}
+
+.bot-left {
+    transform: translate(10rem, -8rem);
+}
+
+.right {
+    transform: translate(-12rem, 6rem);
+}
+
+#book-presentation:hover .top-left,
+#book-presentation:hover .bot-left,
+#book-presentation:hover .right {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+.top-left,
+.bot-left,
+.right {
+    transition: transform 0.8s ease, opacity 0.6s ease;
+}
