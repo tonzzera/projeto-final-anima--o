@@ -71,10 +71,12 @@
     transform: rotate(20deg);
     transition:
     filter 1.5s 300ms ease-in-out,
-    transform 1s ease-in-out;
+    transform 600ms ease-in-out,
+    scale 600ms ease-in-out;
     
     &:hover {
         transform: rotate(30deg);
+        scale: 1.1;
     }
 }
 
@@ -82,10 +84,12 @@
     transform: rotate(99deg);
     transition:
     filter 2.5s 600ms ease-in-out,
-    transform 1s ease-in-out;
+    transform 600ms ease-in-out,
+    scale 600ms ease-in-out;
 
         &:hover {
         transform: rotate(109deg);
+        scale: 1.1;
     }
 }
 
@@ -95,10 +99,12 @@
     height: 4.5rem;
     transition:
     filter 3.5s 900ms ease-in-out,
-    transform 1s ease-in-out;
+    transform 600ms ease-in-out,
+    scale 600ms ease-in-out;
 
     &:hover{
         transform: rotate(-24deg);
+        scale: 1.1;
     }
 
 }

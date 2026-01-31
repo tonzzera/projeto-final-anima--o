@@ -4,17 +4,18 @@
     justify-content: center;
     gap: .5rem;
 
-    
+
 }
 
-.title{
+.title {
     margin-top: 15rem;
-        h2{
-            font: var(--title-sm);
-            color: white;
-            text-align: center;
-        }
+
+    h2 {
+        font: var(--title-sm);
+        color: white;
+        text-align: center;
     }
+}
 
 
 .card {
@@ -87,6 +88,7 @@
 .mensal {
     align-items: center;
     justify-content: center;
+    position: relative;
     z-index: 01;
     rotate: -8deg;
     margin-top: 2rem;
@@ -100,6 +102,21 @@
         margin-bottom: 2rem;
     }
 
+    .star {
+        width: 1.5rem;
+        position: absolute;
+        left: -2rem;
+        top: -2rem;
+        transition: rotate 300ms ease;
+    }
+    .star-sm{
+        width: 1rem;
+        position: absolute;
+        left: -3rem;
+        top: 1rem;
+        transition: rotate 300ms ease;
+    }
+
     small {
         margin-bottom: 7rem;
     }
@@ -109,6 +126,7 @@
     background-color: #002347;
     border: none;
     z-index: 1;
+    position: relative;
     transition: transform 600ms ease, filter 300ms ease;
 
     h3 {
@@ -117,6 +135,14 @@
 
     small {
         margin-bottom: 4.75rem;
+    }
+
+    .bunny {
+        position: absolute;
+        width: 2.8rem;
+        height: 3rem;
+        top: -3rem;
+        left: 1rem;
     }
 
     li::before {
@@ -134,13 +160,28 @@
 }
 
 .anual {
-
+    position: relative;
     rotate: 8deg;
     margin-top: 2rem;
     transition: transform 600ms ease, filter 300ms ease;
 
     h3 {
         margin-top: .5rem;
+    }
+
+    .star-2 {
+        position: absolute;
+        width: 1.6rem;
+        bottom: -3rem;
+        right: -2rem;
+        transition: rotate 300ms ease;
+    }
+    .star-2-sm{
+         position: absolute;
+        width: 1rem;
+        bottom: -5rem;
+        right: 1rem;
+        transition: rotate 300ms ease;
     }
 
 }
@@ -171,5 +212,20 @@
     background-color: #002347;
     z-index: 2;
     filter: brightness(1.1);
+
+
+    .star {
+        rotate: 15deg;
+    }
+    .star-sm{
+        rotate: 15deg;
+    }
+
+    .star-2 {
+        rotate: 15deg;
+    }
+    .star-2-sm{
+        rotate: 15deg;
+    }
 
 }
