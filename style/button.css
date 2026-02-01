@@ -13,9 +13,6 @@
     background-color: #144A72;
     border-radius: .5rem;
     color: white;
-
-
-
 }
 
 .btn-md-purple {
@@ -24,4 +21,39 @@
     background-color: #7D298A;
     border-radius: .5rem;
     color: white;
+}
+
+/* Aplicando a base comum para todos os seus botões das imagens */
+.btn-sm, .btn-md, .btn-md-purple {
+    position: relative; /* Base para o "before" se prender */
+    overflow: hidden;    /* Para o círculo não vazar o border-radius */
+    z-index: 1;          /* Garante que o texto fique acima da animação */
+    transition: filter 0.3s ease;
+    display: inline-flex; /* Melhor para alinhar o conteúdo interno */
+    align-items: center;
+    justify-content: center;
+}
+
+/* O "fantasma" que cria o brilho vindo do centro */
+.btn-sm::before, .btn-md::before, .btn-md-purple::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 150%; /* Suficiente para cobrir o botão retangular */
+    aspect-ratio: 1/1;
+    background: rgba(255, 255, 255, 0.15); /* Cor do brilho */
+    border-radius: 50%;
+    transform: translate(-50%, -50%) scale(0); /* Centralizado e invisível */
+    transition: transform 0.6s ease-out;
+    z-index: -1;
+}
+
+/* Hover: Expande o círculo e aumenta o brilho geral */
+.btn-sm:hover::before, .btn-md:hover::before, .btn-md-purple:hover::before {
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.btn-sm:hover, .btn-md:hover, .btn-md-purple:hover {
+    filter: brightness(1.1);
 }
